@@ -35,7 +35,7 @@ This page is generated from publish profiles, packable project files, central pa
 
 | Property | Value |
 |---|---|
-| `VersionPrefix` | `0.2.12` |
+| `VersionPrefix` | `0.3.0` |
 | `Authors` | `willibrandon` |
 | `PackageLicenseExpression` | `MIT` |
 | `PackageProjectUrl` | `https://github.com/willibrandon/picket` |
@@ -68,6 +68,7 @@ This page is generated from publish profiles, packable project files, central pa
 | `SharpYaml` | `3.13.0` |
 | `System.CommandLine` | `2.0.9` |
 | `System.IO.FileSystem.AccessControl` | `5.0.0` |
+| `System.IO.Hashing` | `10.0.16` |
 | `ZstdNet` | `1.5.7` |
 | `ZstdSharp.Port` | `0.8.8` |
 
